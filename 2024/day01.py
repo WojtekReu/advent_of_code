@@ -13,7 +13,7 @@ def prepare_lists(data):
     list_2 = []
     for line in data.split("\n"):
         value_1 = value_2 = None
-        for value in line.split(' '):
+        for value in line.split(" "):
             if not value:
                 continue
             if value_1:
@@ -27,6 +27,7 @@ def prepare_lists(data):
     list_2.sort(reverse=True)
 
     return list_1, list_2
+
 
 def calculate(list_1, list_2):
     total = 0
@@ -55,4 +56,3 @@ if __name__ == "__main__":
 
     assert result1 == 1651298
     assert result2 == 21306195
-
